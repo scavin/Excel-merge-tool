@@ -1,0 +1,5 @@
+openpyxl
+xlrd
+xlwt
+odfpy
+PyInstaller>=6.0
